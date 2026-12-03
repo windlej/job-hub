@@ -1,26 +1,26 @@
 {
-  "lastUpdated": "2026-12-02T05:22:47Z",
+  "lastUpdated": "2026-12-03T09:47:58Z",
   "jobs": [
     {
       "company": "URM",
       "title": "Support Technician III",
       "location": "Corporate - Spokane, WA",
       "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4663207",
-      "posted": "2026-11-27"
+      "posted": "2026-12-02"
     },
     {
       "company": "URM",
       "title": "Security Engineer II \u2013 Network & Firewall Security",
       "location": "Corporate - Spokane, WA",
       "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4576390",
-      "posted": "2026-11-27"
+      "posted": "2026-12-02"
     },
     {
       "company": "URM",
       "title": "NetSuite System Administrator",
       "location": "Corporate - Spokane, WA",
       "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4640409",
-      "posted": "2026-11-27"
+      "posted": "2026-12-02"
     },
     {
       "company": "Avista",
@@ -35,6 +35,13 @@
       "location": "Thurston County \u2013 Lacey, WA",
       "url": "https://www.governmentjobs.com/jobs/5562687/assistant-regional-administrator-construction",
       "posted": "2026-11-25"
+    },
+    {
+      "company": "F5",
+      "title": "Principal Site Reliability Engineer - Networking",
+      "location": "Spokane Valley",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Principal-Site-Reliability-Engineer---Networking_RP1039371",
+      "posted": "2026-11-24"
     },
     {
       "company": "Washington Trust Bank",
@@ -79,10 +86,17 @@
       "posted": "2026-03-09"
     },
     {
-      "company": "Global CU",
-      "title": "Desktop Support Technician I, II, III",
-      "location": "Renton, WA",
-      "url": "https://careers-globalcu.icims.com/jobs/9716/desktop-support-technician-i%2c-ii%2c-iii/job",
+      "company": "SEL",
+      "title": "Project Engineer - Security (Multiple Openings)",
+      "location": "Washington - Pullman",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Engineer---Security--Multiple-Openings-_2026-26152",
+      "posted": null
+    },
+    {
+      "company": "SEL",
+      "title": "Project Administrator - Planning Emphasis (MTI Build Team)",
+      "location": "Washington - Pullman",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Administrator---Planning-Emphasis--MTI-Build-Team-_2026-24784",
       "posted": null
     }
   ]
