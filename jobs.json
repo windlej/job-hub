@@ -1,6 +1,13 @@
 {
-  "lastUpdated": "2026-12-03T09:47:58Z",
+  "lastUpdated": "2026-12-04T16:38:17Z",
   "jobs": [
+    {
+      "company": "Avista",
+      "title": "Project Management Intern (Business, Construction Management, Information Technology, Engineering Majors)",
+      "location": "Spokane, WA",
+      "url": "https://recruiting2.ultipro.com/AVI1000AMAST/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=4d5366b1-6916-483f-aeed-3cad13eb1d19",
+      "posted": "2026-12-03"
+    },
     {
       "company": "URM",
       "title": "Support Technician III",
@@ -35,13 +42,6 @@
       "location": "Thurston County \u2013 Lacey, WA",
       "url": "https://www.governmentjobs.com/jobs/5562687/assistant-regional-administrator-construction",
       "posted": "2026-11-25"
-    },
-    {
-      "company": "F5",
-      "title": "Principal Site Reliability Engineer - Networking",
-      "location": "Spokane Valley",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Principal-Site-Reliability-Engineer---Networking_RP1039371",
-      "posted": "2026-11-24"
     },
     {
       "company": "Washington Trust Bank",
@@ -86,17 +86,10 @@
       "posted": "2026-03-09"
     },
     {
-      "company": "SEL",
-      "title": "Project Engineer - Security (Multiple Openings)",
-      "location": "Washington - Pullman",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Engineer---Security--Multiple-Openings-_2026-26152",
-      "posted": null
-    },
-    {
-      "company": "SEL",
-      "title": "Project Administrator - Planning Emphasis (MTI Build Team)",
-      "location": "Washington - Pullman",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Administrator---Planning-Emphasis--MTI-Build-Team-_2026-24784",
+      "company": "Global CU",
+      "title": "Security Risk and Compliance Manager",
+      "location": "",
+      "url": "https://careers-globalcu.icims.com/jobs/10012/security-risk-and-compliance-manager/job",
       "posted": null
     }
   ]
