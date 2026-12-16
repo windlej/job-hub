@@ -5,11 +5,15 @@ async function loadJobs() {
     try {
         const res = await fetch('jobs.json?' + Date.now());
         const data = await res.json();
+        const failed = data.failedSources || [];
+        const warning = failed.length
+            ? `<p style="color: #b9770e;">Could not check ${escapeHtml(failed.join(', '))} on the last update. Their listings may be out of date or missing.</p>`
+            : '';
         if (!data.jobs || data.jobs.length === 0) {
-            container.innerHTML = '<p style="color: #7f8c8d;">No aggregated jobs yet. Check back later - first scrape may run on schedule.</p>';
+            container.innerHTML = warning + '<p style="color: #7f8c8d;">No Spokane-area or remote IT jobs found right now.</p>';
             return;
         }
-        container.innerHTML = data.jobs.slice(0, 50).map(j => `
+        container.innerHTML = warning + data.jobs.slice(0, 50).map(j => `
             <div class="job-item">
                 <div class="job-title"><a href="${j.url}" target="_blank" rel="noopener">${escapeHtml(j.title)}</a></div>
                 <div class="job-meta">${escapeHtml(j.company)} • ${escapeHtml(j.location || 'N/A')} • ${new Date(j.posted || data.lastUpdated).toLocaleDateString()}</div>

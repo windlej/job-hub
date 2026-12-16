@@ -34,7 +34,8 @@
       "category": "government",
       "host": "wd503",
       "tenant": "spokanecounty",
-      "site": "Spokane"
+      "site": "Spokane",
+      "local": true
     },
     {
       "name": "WSU",
