@@ -39,6 +39,9 @@ Add a company by appending an entry to `data/sources.json` - no code changes nee
 These render client-side or block bots, so they need HTML parsing or a headless
 browser (not free in GitHub Actions without workarounds):
 
+- F5, SEL and WSU (Workday) are configured but **blocked from GitHub Actions**:
+  Cloudflare answers GitHub's servers with a bot check (HTTP 429 with
+  `cf-mitigated: challenge`). They work from a home connection.
 - Paycom (Gesa), PeopleAdmin (Gonzaga), custom sites (NoaNet, Providence, MultiCare)
 - Workday tenants that need extra setup: D.A. Davidson, Banner Bank (return HTTP 422)
 

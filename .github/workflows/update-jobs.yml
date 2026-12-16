@@ -2,7 +2,8 @@ name: Update Aggregated Jobs
 
 on:
   schedule:
-    - cron: '0 8 * * 1-5'
+    # Off the hour: GitHub delays scheduled runs most at :00.
+    - cron: '23 9 * * 1-5'
   workflow_dispatch:
 
 permissions:
@@ -13,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Run scraper
@@ -29,4 +30,5 @@ jobs:
             exit 0
           fi
           git commit -m "Update aggregated jobs"
-          git push
+          # Retry once, in case main moved or GitHub had a passing error.
+          git push || { sleep 30; git pull --rebase && git push; }

@@ -47,6 +47,10 @@ STALE_DAYS = 14  # how long a failing source's last good results are kept
 FETCH_ERRORS = (OSError, http.client.HTTPException, ValueError)
 
 
+class BlockedError(OSError):
+    """The site answered with a bot check instead of data."""
+
+
 def fetch(url, body=None, headers=None):
     """GET/POST with backoff on rate limits, server errors and timeouts."""
     req = urllib.request.Request(
@@ -58,6 +62,10 @@ def fetch(url, body=None, headers=None):
             with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
                 return resp.read().decode("utf-8", "ignore")
         except urllib.error.HTTPError as exc:
+            # A Cloudflare challenge arrives as a 429 but is not a rate limit:
+            # retrying cannot pass it, so give up on this source at once.
+            if exc.headers.get("cf-mitigated") == "challenge":
+                raise BlockedError("blocked by Cloudflare's bot check") from exc
             if attempt == REQUEST_ATTEMPTS or (exc.code != 429 and exc.code < 500):
                 raise
             retry_after = exc.headers.get("Retry-After", "")
