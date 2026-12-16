@@ -1,47 +1,9 @@
 {
-  "lastUpdated": "2026-12-16T18:39:28Z",
-  "jobs": [
-    {
-      "company": "Compunet",
-      "title": "Senior Cybersecurity Solutions Engineer",
-      "location": "Portland, OR 97224; Seattle, WA 98028",
-      "url": "https://job-boards.greenhouse.io/compunetinc/jobs/5461672008",
-      "posted": "2026-12-07"
-    },
-    {
-      "company": "Avista",
-      "title": "Project Management Intern (Business, Construction Management, Information Technology, Engineering Majors)",
-      "location": "Spokane, WA",
-      "url": "https://recruiting2.ultipro.com/AVI1000AMAST/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=4d5366b1-6916-483f-aeed-3cad13eb1d19",
-      "posted": "2026-12-03"
-    },
-    {
-      "company": "Washington Trust Bank",
-      "title": "Credit Analyst II/III",
-      "location": "Seattle, WA",
-      "url": "https://recruiting2.ultipro.com/WAS1000WTB/JobBoard/cb002c76-8419-4941-9c78-d28ae4e9c89e/OpportunityDetail?opportunityId=ddb09431-bbd1-4821-8c10-3bd89f79083b",
-      "posted": "2026-11-24"
-    },
-    {
-      "company": "Washington Trust Bank",
-      "title": "Credit Analyst II/III",
-      "location": "Spokane, WA",
-      "url": "https://recruiting2.ultipro.com/WAS1000WTB/JobBoard/cb002c76-8419-4941-9c78-d28ae4e9c89e/OpportunityDetail?opportunityId=f1af6e4e-5235-4929-82bb-0442a8fb1aa0",
-      "posted": "2026-09-17"
-    },
-    {
-      "company": "Compunet",
-      "title": "Solutions Architect-Cybersecurity ",
-      "location": "Portland, OR 97224; Seattle, WA 98028",
-      "url": "https://job-boards.greenhouse.io/compunetinc/jobs/5147446008",
-      "posted": "2026-03-09"
-    },
-    {
-      "company": "Global CU",
-      "title": "Security Risk and Compliance Manager",
-      "location": "",
-      "url": "https://careers-globalcu.icims.com/jobs/10012/security-risk-and-compliance-manager/job",
-      "posted": null
-    }
-  ]
+  "lastUpdated": "2026-12-16T22:44:29Z",
+  "failedSources": [
+    "F5",
+    "SEL",
+    "WSU"
+  ],
+  "jobs": []
 }
