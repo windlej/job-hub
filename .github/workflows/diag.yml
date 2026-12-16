@@ -1,0 +1,45 @@
+# Temporary: shows how Workday answers requests from a GitHub runner.
+name: Diagnose Workday 429
+on:
+  push:
+    branches: [diag/workday-429]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Probe each board
+        run: |
+          cat > probe.py <<'PY'
+          import json, time, urllib.request, urllib.error
+          UA = "Mozilla/5.0 (compatible; JobHubBot/1.0; +https://github.com/windlej/job-hub)"
+          KEEP = ("retry-after", "server", "cf-ray", "cf-mitigated", "content-type", "x-ratelimit-remaining")
+          BOARDS = [("spokanecounty","wd503","Spokane"), ("ffive","wd5","f5jobs"),
+                    ("selinc","wd1","SEL"), ("wsu","wd5","WSU_Jobs")]
+          def call(url, data=None):
+              req = urllib.request.Request(url, data=data, headers={"User-Agent": UA,
+                  "Accept": "application/json", **({"Content-Type": "application/json"} if data else {})})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      status, headers, body = r.status, r.headers, r.read()
+              except urllib.error.HTTPError as e:
+                  status, headers, body = e.code, e.headers, e.read()
+              except OSError as e:
+                  return print("   error:", e)
+              print("  ", status, {k: headers[k] for k in KEEP if headers[k]})
+              if status != 200:
+                  print("   body:", body[:300])
+          body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""}).encode()
+          for wait in (0, 180):
+              time.sleep(wait)
+              print(f"=== round after {wait}s")
+              for t, h, s in BOARDS:
+                  base = f"https://{t}.{h}.myworkdayjobs.com"
+                  print(t, "API search"); call(f"{base}/wday/cxs/{t}/{s}/jobs", body)
+                  print(t, "public page"); call(f"{base}/{s}")
+                  print(t, "robots.txt"); call(f"{base}/robots.txt")
+                  time.sleep(10)
+          PY
+          python3 probe.py
