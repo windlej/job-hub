@@ -13,22 +13,6 @@
       "token": "STCU1"
     },
     {
-      "name": "F5",
-      "type": "workday",
-      "category": "tech",
-      "host": "wd5",
-      "tenant": "ffive",
-      "site": "f5jobs"
-    },
-    {
-      "name": "SEL",
-      "type": "workday",
-      "category": "tech",
-      "host": "wd1",
-      "tenant": "selinc",
-      "site": "SEL"
-    },
-    {
       "name": "Spokane County",
       "type": "workday",
       "category": "government",
@@ -36,14 +20,6 @@
       "tenant": "spokanecounty",
       "site": "Spokane",
       "local": true
-    },
-    {
-      "name": "WSU",
-      "type": "workday",
-      "category": "healthcare_edu",
-      "host": "wd5",
-      "tenant": "wsu",
-      "site": "WSU_Jobs"
     },
     {
       "name": "OSOS",
