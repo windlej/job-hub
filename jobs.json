@@ -1,7 +1,9 @@
 {
-  "lastUpdated": "2026-12-18T15:53:36Z",
+  "lastUpdated": "2026-12-21T19:20:35Z",
   "failedSources": [
     "Spokane County",
+    "OSOS",
+    "WSDOT",
     "TierPoint",
     "Global CU"
   ],
