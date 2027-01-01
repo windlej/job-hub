@@ -1,7 +1,8 @@
 {
-  "lastUpdated": "2026-12-31T17:23:21Z",
+  "lastUpdated": "2027-01-01T17:37:27Z",
   "failedSources": [
     "Spokane County",
+    "OSOS",
     "TierPoint",
     "Global CU"
   ],
@@ -12,7 +13,7 @@
       "location": "Corporate - Spokane, WA",
       "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4763875",
       "posted": "2026-12-30",
-      "seen": "2026-12-31"
+      "seen": "2027-01-01"
     }
   ]
 }
